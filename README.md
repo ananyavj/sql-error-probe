@@ -126,6 +126,5 @@ Notebook 3 trains the probe with gradient descent in PyTorch and compares layers
 
 Questions, reference SQL and databases come from [FINCH](https://huggingface.co/datasets/domyn/FINCH) by Domyn ([paper](https://arxiv.org/abs/2510.01887)), licensed CC BY-NC 4.0. FINCH includes material from Spider and BIRD. The files in `data/` contain parts of FINCH and carry the same licence. The language model is [Qwen2.5-Coder 1.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct) (Apache 2.0). The fonts are Schibsted Grotesk and IBM Plex Mono (SIL Open Font License).
 
-This is an independent project. It is not made or endorsed by Domyn.
 
 Made by Ananya ([ananyavj](https://github.com/ananyavj)).
